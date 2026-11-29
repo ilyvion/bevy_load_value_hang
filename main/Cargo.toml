@@ -1,0 +1,21 @@
+# The same reproduction, built against Bevy's main branch at the commit it was tested on.
+[package]
+name = "bevy_load_value_hang_main"
+version = "0.1.0"
+edition = "2024"
+publish = false
+
+[[bin]]
+name = "bevy_load_value_hang_main"
+path = "../src/main.rs"
+
+[dependencies]
+bevy = { git = "https://github.com/bevyengine/bevy", rev = "5c485c424a0834de2a701c85af364ec72367bb22", default-features = false, features = [
+    "std",
+    "multi_threaded",
+    "async_executor",
+    "bevy_asset",
+    "bevy_image",
+    "png",
+] }
+image = { version = "0.25", default-features = false, features = ["png"] }

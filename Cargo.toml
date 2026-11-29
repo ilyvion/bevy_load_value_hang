@@ -1,0 +1,16 @@
+[package]
+name = "bevy_load_value_hang"
+version = "0.1.0"
+edition = "2024"
+publish = false
+
+[dependencies]
+bevy = { version = "=0.20.1", default-features = false, features = [
+    "std",
+    "multi_threaded",
+    "async_executor",
+    "bevy_asset",
+    "bevy_image",
+    "png",
+] }
+image = { version = "0.25", default-features = false, features = ["png"] }
